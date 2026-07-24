@@ -1,0 +1,11 @@
+:root {
+  --color-bg-primary: #FAF6EB;
+  --color-bg-pink: #FBDDD4;
+  --color-text-primary: #1D2D3D;
+  --color-text-secondary: #4A4A4A;
+  --color-text-nav: #333333;
+  --color-accent-red: #D11F24;
+  --font-primary: 'Playfair Display', serif;
+  --font-secondary: 'Lora', serif;
+  --transition-standard: all 0.3s ease;
+}

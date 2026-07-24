@@ -1,0 +1,6 @@
+{
+  "name": "J.Chef Fine Dining",
+  "description": "A responsive, vanilla HTML/CSS/JS template for a fine dining restaurant hero section.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

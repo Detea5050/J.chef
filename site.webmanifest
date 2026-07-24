@@ -1,0 +1,10 @@
+{
+  "name": "J.Chef Fine Dining",
+  "short_name": "J.Chef",
+  "description": "A refined fine dining restaurant website for J.Chef.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f4ef",
+  "theme_color": "#6f3f24",
+  "icons": []
+}

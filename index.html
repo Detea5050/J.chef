@@ -3,32 +3,43 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="J.Chef is a refined fine dining restaurant offering personalized menus, private chef experiences, and elegant event catering in San Francisco." />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="description" content="J.Chef is a refined fine dining restaurant in San Francisco offering personalized menus, private chef experiences, and elegant event catering." />
     <meta name="keywords" content="fine dining restaurant, San Francisco restaurant, private chef, event catering, gourmet dining, J.Chef" />
     <meta name="author" content="J.Chef" />
     <meta name="robots" content="index, follow" />
     <meta name="theme-color" content="#6f3f24" />
-    <meta property="og:title" content="J.Chef | Fine Dining Restaurant" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta property="og:title" content="J.Chef | Fine Dining Restaurant in San Francisco" />
     <meta property="og:description" content="Discover refined culinary experiences, personalized menus, and exceptional hospitality at J.Chef." />
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="J.Chef" />
     <meta property="og:url" content="https://jchef.com/" />
     <meta property="og:image" content="/src/assets/images/hero_scallops_1784737953568.jpg" />
+    <meta property="og:image:alt" content="A refined plate presentation from J.Chef" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="J.Chef | Fine Dining Restaurant" />
+    <meta name="twitter:title" content="J.Chef | Fine Dining Restaurant in San Francisco" />
     <meta name="twitter:description" content="Refined cuisine, elegant service, and unforgettable dining experiences." />
     <link rel="canonical" href="https://jchef.com/" />
+    <link rel="manifest" href="/site.webmanifest" />
     <title>J.Chef | Fine Dining Restaurant in San Francisco</title>
     <link rel="stylesheet" href="/src/css/style.css" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Restaurant",
+        "@type": ["Restaurant", "Organization"],
         "name": "J.Chef",
-        "description": "A refined fine dining restaurant offering personalized menus, private chef experiences, and event catering.",
+        "description": "A refined fine dining restaurant in San Francisco offering personalized menus, private chef experiences, and event catering.",
         "telephone": "+1-123-456-7890",
         "email": "info@jchef.com",
         "url": "https://jchef.com/",
         "servesCuisine": "Fine Dining",
+        "sameAs": [
+          "https://www.instagram.com/",
+          "https://www.facebook.com/",
+          "https://www.x.com/"
+        ],
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "500 Terry Francine St.",
@@ -63,13 +74,13 @@
         <div class="hero__content">
           <h1 class="hero__title">Exquisite Culinary<br>Creations</h1>
           <p class="hero__subtitle">Experience culinary excellence<br>beyond imagination.</p>
-          <a href="#" class="hero__cta">Explore More</a>
+          <a href="#menu" class="hero__cta">Explore More</a>
           <!-- Secondary Image -->
-          <img src="/src/assets/images/chef_plating_1784737967263.jpg" alt="Chef plating a dish" class="hero__secondary-image" />
+          <img src="/src/assets/images/chef_plating_1784737967263.jpg" alt="Chef plating a gourmet dish at J.Chef" class="hero__secondary-image" loading="lazy" decoding="async" />
         </div>
         <div class="hero__image-container">
           <!-- Main Hero Image -->
-          <img src="/src/assets/images/hero_scallops_1784737953568.jpg" alt="Seared scallops fine dining" class="hero__main-image scroll-zoom" />
+          <img src="/src/assets/images/hero_scallops_1784737953568.jpg" alt="Seared scallops plated at J.Chef" class="hero__main-image scroll-zoom" loading="eager" fetchpriority="high" decoding="async" />
         </div>
       </section>
 
@@ -78,9 +89,9 @@
         <p class="about-section__text">
           J.Chef is synonymous with culinary sophistication, offering a unique blend of flavors and elegance. We specialize in creating exceptional dining experiences personalized to your tastes, using only the finest local and seasonal ingredients. Our relentless commitment to detail and personalized service sets us apart in the world of gastronomy.
         </p>
-        <a href="#" class="about-section__cta">Discover more</a>
+        <a href="#menu" class="about-section__cta">Discover more</a>
         <div class="about-section__image-container">
-          <img src="/src/assets/images/about_scallop_1784738234012.jpg" alt="Macro shot of a scallop" class="about-section__image scroll-zoom" />
+          <img src="/src/assets/images/about_scallop_1784738234012.jpg" alt="Macro shot of a scallop featured in the J.Chef dining experience" class="about-section__image scroll-zoom" loading="lazy" decoding="async" />
         </div>
       </section>
 
@@ -91,7 +102,7 @@
         <div class="menu-grid">
           <div class="menu-item">
             <div class="menu-item__image-wrapper">
-              <img src="/src/assets/images/menu_risotto_1784738506115.jpg" alt="Truffle Risotto" class="menu-item__image" />
+              <img src="/src/assets/images/menu_risotto_1784738506115.jpg" alt="Truffle Risotto dish from the J.Chef menu" class="menu-item__image" loading="lazy" decoding="async" />
             </div>
             <h3 class="menu-item__title">Truffle Risotto</h3>
             <p class="menu-item__desc">Creamy arborio rice, wild mushrooms, shaved black truffle, aged parmesan.</p>
@@ -99,7 +110,7 @@
           
           <div class="menu-item">
             <div class="menu-item__image-wrapper">
-              <img src="/src/assets/images/menu_lobster_1784738519559.jpg" alt="Lobster Thermidor" class="menu-item__image" />
+              <img src="/src/assets/images/menu_lobster_1784738519559.jpg" alt="Lobster Thermidor plated by J.Chef" class="menu-item__image" loading="lazy" decoding="async" />
             </div>
             <h3 class="menu-item__title">Lobster Thermidor</h3>
             <p class="menu-item__desc">Butter-poached lobster tail, cognac cream sauce, duchess potatoes.</p>
@@ -122,14 +133,14 @@
           </div>
         </div>
         
-        <a href="#" class="menu-section__cta">View Full Menu</a>
+        <a href="#contact" class="menu-section__cta">View Full Menu</a>
       </section>
 
       <section class="services-section">
         <h2 class="services-section__title">Services</h2>
         <div class="services-section__content">
           <div class="services-section__image-container">
-            <img src="/src/assets/images/services_scallop_1784739263900.jpg" alt="Services scallop" class="services-section__image scroll-zoom" />
+            <img src="/src/assets/images/services_scallop_1784739263900.jpg" alt="Fine dining service experience at J.Chef" class="services-section__image scroll-zoom" loading="lazy" decoding="async" />
           </div>
           <div class="services-section__grid">
             <div class="service-item">
